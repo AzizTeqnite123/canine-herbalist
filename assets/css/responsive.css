@@ -1,0 +1,686 @@
+@media (max-width : 1200px) {
+    .mainBannerRow {
+        padding: 200px 0;
+    }
+
+    .cancerWebinarRow {
+        gap: 30px;
+    }
+
+    .meetRitaHogan,
+    .collectionsAll,
+    .sharedExperince,
+    .howWeCanHelp,
+    .faqMn,
+    .learnPodcast,
+    .canineHerbalistPodcast,
+    .shopAllMain,
+    .exploreCourse,
+    .imageWithContent,
+    .cancerWebinarSec {
+        margin: 100px 0;
+    }
+
+    .mainFooterSite {
+        margin-top: 100px;
+    }
+
+    .headingH1 {
+        font-size: 42px;
+    }
+
+    .mainBtn :is(a, button) {
+        padding: 20px 40px;
+    }
+
+    .headingH2 {
+        font-size: 32px;
+    }
+
+    .SecCollectionTag {
+        padding: 20px;
+        font-size: 22px;
+    }
+
+    .canineHerbalistPodcastContent {
+        padding: 30px;
+    }
+
+    .meetHoganContent {
+        padding: 30px;
+    }
+
+    .ourDoogSleevesRowContent {
+        padding: 30px;
+    }
+
+    .exploreCourseRowContent {
+        padding: 30px;
+    }
+
+    .howWeCanHelpContent {
+        padding: 30px;
+    }
+}
+
+@media (max-width : 1024px) {
+    .mainBannerRow {
+        padding: 170px 0;
+    }
+
+    .headingH1 {
+        font-size: 38px;
+    }
+
+    .mainBtn :is(a, button) {
+        font-size: 16px;
+        padding: 15px 30px;
+    }
+
+    .meetRitaHogan,
+    .collectionsAll,
+    .sharedExperince,
+    .howWeCanHelp,
+    .faqMn,
+    .learnPodcast,
+    .canineHerbalistPodcast,
+    .shopAllMain,
+    .exploreCourse,
+    .imageWithContent,
+    .cancerWebinarSec {
+        margin: 80px 0;
+    }
+
+    .imageWithContentRow {
+        gap: 20px;
+    }
+
+    .headingH2 {
+        font-size: 28px;
+    }
+
+    .imageWithContentContent .headingH2 {
+        margin-bottom: 20px;
+    }
+
+    .imageWithContentContent :is(p, li) {
+        margin-top: 15px;
+    }
+
+    .mainBtn {
+        margin-top: 40px;
+    }
+
+    .SecBtmCollectionTag {
+        margin-top: 50px;
+        gap: 15px;
+    }
+
+    .SecCollectionTag {
+        padding: 15px;
+        font-size: 20px;
+    }
+
+    .mainBanner {
+        min-height: 90vh;
+    }
+
+    .exploreCourseRow {
+        gap: 20px;
+    }
+
+    .ourDoogSleeves {
+        min-height: 90vh;
+    }
+
+    .categoryBulletsMainBox h3 {
+        font-size: 17px;
+    }
+
+    .cancerWebinarRow {
+        gap: 20px;
+    }
+
+    .categoryBulletsMainRow {
+        gap: 15px;
+    }
+
+    .headingHeader {
+        margin-bottom: 40px;
+    }
+
+    .learnPodCastRow {
+        gap: 20px;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .latestPodCastBox {
+        padding: 20px;
+    }
+
+    .latestPodCastBox span {
+        font-size: 13px;
+    }
+
+    .latestPodCastBox h3 {
+        font-size: 22px;
+        max-width: 270px;
+    }
+
+    .podCastBtn {
+        margin-top: 40px;
+    }
+
+    .meetHoganContent {
+        padding: 20px;
+    }
+
+    body :is(.swiper-button-next, .swiper-button-prev) {
+        height: 40px;
+        width: 40px;
+        min-width: 40px;
+    }
+
+    .collectionContent h3 {
+        font-size: 14px;
+    }
+
+    .expTestiBox h4 {
+        font-size: 20px;
+        line-height: 30px;
+    }
+
+    .howWeCanHelpContent {
+        padding: 30px 20px;
+    }
+
+    .howWeCanHelpContent {
+        margin-right: -70px;
+    }
+
+    .howWeCanHelpContent p {
+        font-size: 16px;
+        line-height: 20px;
+        margin-top: 15px;
+    }
+
+    .mainFooterSite {
+        margin-top: 80px;
+    }
+
+    .footHead {
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+
+    .fiedlNsltr input,
+    .fiedlNsltr button {
+        min-height: 44px;
+    }
+
+    .mainFooterContentHldr {
+        margin: 30px 0;
+    }
+
+    .accordion-item-header h5 {
+        font-size: 25px;
+    }
+
+    .accordion-item-header {
+        padding: 20px;
+    }
+
+    .accordion-item-body-content {
+        padding: 20px;
+    }
+
+    .accordion-item-header::after {
+        width: 20px;
+        height: 20px;
+        min-width: 20px;
+    }
+
+    .categoryBulletsMain {
+        margin: 30px 0 40px;
+    }
+
+    .shopAllProdCardPrice {
+        font-size: 24px;
+    }
+
+    .meetHoganContent p {
+        margin-top: 15px;
+    }
+}
+
+@media (max-width : 768px) {
+    .mainBanner {
+        min-height: 80vh;
+    }
+
+    .mainBannerRow {
+        padding: 140px 0;
+    }
+
+    .meetRitaHogan,
+    .collectionsAll,
+    .sharedExperince,
+    .howWeCanHelp,
+    .faqMn,
+    .learnPodcast,
+    .canineHerbalistPodcast,
+    .shopAllMain,
+    .exploreCourse,
+    .imageWithContent,
+    .cancerWebinarSec {
+        margin: 60px 0;
+    }
+
+    .imageWithContentRow {
+        gap: 30px;
+        grid-template-columns: 1fr;
+    }
+
+    .imageWithContentContent {
+        max-width: 100%;
+    }
+
+    .SecBtmCollectionTag {
+        margin-top: 40px;
+        gap: 15px;
+    }
+
+    .SecCollectionTag {
+        padding: 15px;
+        font-size: 18px;
+    }
+
+    .exploreCourseRow {
+        gap: 30px;
+        grid-template-columns: 1fr;
+    }
+
+    .ourDoogSleeves {
+        min-height: 80vh;
+    }
+
+    .headingH1 {
+        font-size: 34px;
+    }
+
+    .cancerWebinarRow {
+        gap: 30px;
+        grid-template-columns: 1fr;
+    }
+
+    .cancerWebinarRowContent .headingH2 {
+        max-width: 100%;
+    }
+
+    .canineHerbalistPodcastRow {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .meetRitaHoganRow {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .expTestiBox h4 {
+        font-size: 18px;
+        line-height: 25px;
+    }
+
+    .mainFooterSite {
+        margin-top: 60px;
+    }
+
+    .mainFooterSiteTopRow {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .headingH2 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width : 576px) {
+    .mainBanner {
+        min-height: 70vh;
+    }
+
+    .mainBannerRow {
+        padding: 100px 0;
+    }
+
+    .headingH1 {
+        font-size: 30px;
+    }
+
+    .mainBtn :is(a, button) {
+        font-size: 14px;
+        padding: 15px 30px;
+    }
+
+    .meetRitaHogan,
+    .collectionsAll,
+    .sharedExperince,
+    .howWeCanHelp,
+    .faqMn,
+    .learnPodcast,
+    .canineHerbalistPodcast,
+    .shopAllMain,
+    .exploreCourse,
+    .imageWithContent,
+    .cancerWebinarSec {
+        margin: 40px 0;
+    }
+
+    .imageWithContentContent .headingH2 {
+        margin-bottom: 15px;
+    }
+
+    .headingH2 {
+        font-size: 22px;
+    }
+
+    .imageWithContentContent :is(p, li) {
+        margin-top: 10px;
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    .mainBtn {
+        margin-top: 30px;
+    }
+
+    .SecBtmCollectionTag {
+        margin-top: 30px;
+        gap: 10px;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .SecCollectionTag {
+        padding: 13px;
+        font-size: 16px;
+        border-radius: 5px;
+    }
+
+    .exploreCourseRow {
+        gap: 20px;
+    }
+
+    .imageWithContentRow {
+        gap: 20px;
+    }
+
+    .exploreCourseImage {
+        gap: 10px;
+    }
+
+    .exploreCourseImage img {
+        border-radius: 5px;
+    }
+
+    .ourDoogSleevesRowContent {
+        padding: 20px;
+        margin-right: auto;
+    }
+
+    .ourDoogSleevesRowContent p {
+        margin-top: 10px;
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    .categoryBulletsMain {
+        margin: 20px 0 30px;
+    }
+
+    .categoryBulletsMainRow {
+        gap: 10px;
+        grid-template-columns: 1fr;
+    }
+
+    .categoryBulletsMainBox h3 {
+        font-size: 16px;
+    }
+
+    .cancerWebinarRow {
+        gap: 20px;
+    }
+
+    .cancerWebinarRowContent p {
+        font-size: 14px;
+        line-height: 18px;
+        margin-top: 10px;
+    }
+
+    .headingHeader {
+        margin-bottom: 30px;
+    }
+
+    .mainBtn.desktopBtn {
+        display: none;
+    }
+
+    .shopAllMain .headingHeader,
+    .headingHeader.left {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .shopAllProdCardContent {
+        padding: 15px 10px;
+    }
+
+    body .shopAllMain :is(.swiper-button-next) {
+        right: 10px;
+    }
+
+    body .shopAllMain :is(.swiper-button-prev) {
+        left: 10px;
+    }
+
+    body :is(.swiper-button-next, .swiper-button-prev) {
+        height: 30px;
+        width: 30px;
+        padding: 9px;
+        min-width: 30px;
+    }
+
+    .shopAllProdCardPrice {
+        font-size: 20px;
+    }
+
+    .shopAllProdCardName {
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    .canineHerbalistPodcastContent {
+        padding: 20px;
+    }
+
+    .canineHerbalistPodcastContent p {
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    .learnPodCastRow {
+        gap: 15px;
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .latestPodCastBox h3 {
+        font-size: 18px;
+        margin-top: 10px;
+    }
+
+    .podCastBtn {
+        margin-top: 30px;
+    }
+
+    .podCastBtn a {
+        padding: 14px;
+    }
+
+    .meetHoganContent p {
+        margin-top: 10px;
+    }
+
+    .meetHoganContent p {
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    .collectionsSlider {
+        max-width: 71%;
+    }
+
+    .collectionContent h3 {
+        font-size: 13px;
+    }
+
+    .headingHeader p {
+        font-size: 14px;
+        line-height: 18px;
+        margin-top: 10px;
+    }
+
+    .expTestiBox {
+        padding: 20px;
+    }
+
+    .swiper-slide:has(.expTestiBox) {
+        border-radius: 10px;
+    }
+
+    .expTestiBox h4 {
+        font-size: 16px;
+        line-height: 20px;
+        margin-top: 10px;
+    }
+
+    .rating_star {
+        --star-size: 16px;
+        --star-gap: 2px;
+    }
+
+    .btnPaginationHldr {
+        margin-top: 20px;
+    }
+
+    body :is(.swiper-pagination-bullet) {
+        height: 7px;
+        width: 7px;
+        margin: 0 3px !important;
+    }
+
+    body :is(.swiper-pagination-bullet-active) {
+        height: 10px;
+        width: 10px;
+    }
+
+    .expTestiBox span {
+        font-size: 14px;
+        margin-top: 15px;
+    }
+
+    .howWeCanHelpRow {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .howWeCanHelpContent {
+        margin: 0px;
+        max-width: 100%;
+    }
+
+    .howWeCanHelpContent {
+        padding: 20px 15px;
+    }
+
+    .howWeCanHelpContent p {
+        font-size: 14px;
+        line-height: 18px;
+        margin-top: 10px;
+    }
+
+    .accordion-item-header {
+        padding: 15px;
+    }
+
+    .accordion-item-header h5 {
+        font-size: 20px;
+    }
+
+    .accordion-item-header::after {
+        width: 18px;
+        height: 18px;
+        min-width: 18px;
+    }
+
+    .accordion-item-body-content {
+        padding: 15px;
+    }
+
+    .accordion-item-body-content :is(p, ul li, ol li) {
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    .mainFooterSiteTopRow {
+        grid-template-columns: repeat(1, 1fr);
+        gap: 20px;
+    }
+
+    .footHead {
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+
+    .mainFooterNsLtr p {
+        font-size: 14px;
+        line-height: 18px;
+    }
+
+    .fiedlNsltr input,
+    .fiedlNsltr button {
+        min-height: 40px;
+        padding: 1px 10px;
+    }
+
+    .mainFooterLinks ul {
+        gap: 10px;
+        margin-top: 20px;
+    }
+
+    .mainFooterLinks ul li a {
+        font-size: 14px;
+    }
+
+    .footerLogoHldr {
+        max-width: 150px;
+    }
+
+    .mainFooterContentHldr p {
+        font-size: 12px;
+        line-height: 17px;
+    }
+
+    .mainFooterContentHldr {
+        margin: 20px 0;
+    }
+
+    .footerBtm {
+        padding: 15px 0;
+    }
+
+    .ftrBtmText p {
+        font-size: 12px;
+    }
+
+    .ourDoogSleeves {
+        min-height: 70vh;
+    }
+}

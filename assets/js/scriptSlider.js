@@ -25,12 +25,8 @@ document.addEventListener("DOMContentLoaded", function () {
                         slidesPerView: 3,
                         spaceBetween: 20,
                     },
-                    1025: {
-                        slidesPerView: 4,
-                        spaceBetween: 20
-                    },
 
-                    1200: {
+                    1025: {
                         slidesPerView: 3,
                         spaceBetween: 30
                     },
@@ -40,7 +36,6 @@ document.addEventListener("DOMContentLoaded", function () {
     };
     MultipleSlider();
 });
-
 
 document.addEventListener("DOMContentLoaded", function () {
     const MultipleSlider = () => {
@@ -58,20 +53,20 @@ document.addEventListener("DOMContentLoaded", function () {
                 },
                 breakpoints: {
                     150: {
-                        slidesPerView: 1.3,
+                        slidesPerView: 2,
                         spaceBetween: 10
                     },
                     576: {
-                        slidesPerView: 2.3,
+                        slidesPerView: 4,
                         spaceBetween: 15
                     },
                     769: {
-                        slidesPerView: 3,
+                        slidesPerView: 5,
                         spaceBetween: 20,
                     },
                     1025: {
-                        slidesPerView: 4,
-                        spaceBetween: 20
+                        slidesPerView: 6,
+                        spaceBetween: 30
                     },
 
                     1200: {

@@ -441,7 +441,8 @@ img {
 
 .videoLoopHldr {
     width: 100%;
-    height: 800px
+    height: 100%;
+    aspect-ratio: 2 / 1.1;
 }
 
 .videoLoopHldr :is(iframe, video) {
@@ -534,6 +535,7 @@ img {
 body :is(.swiper-button-next, .swiper-button-prev) {
     height: 44px;
     width: 44px;
+    min-width: 44px;
     background: #5C856B;
     border-radius: 50%;
     padding: 13px;
@@ -578,7 +580,7 @@ body .shopAllMain :is(.swiper-button-prev) {
     background: #FFFAF2;
     border-radius: 10px;
     display: grid;
-    grid-template-columns: 1fr 1.5fr;
+    grid-template-columns: 1fr 1.3fr;
     align-items: center;
 }
 
@@ -749,7 +751,7 @@ body .shopAllMain :is(.swiper-button-prev) {
 
 .collectionsSlider {
     width: 100%;
-    max-width: 87%;
+    max-width: 85%;
     margin-left: auto;
     margin-right: auto;
 }
@@ -775,7 +777,7 @@ body .shopAllMain :is(.swiper-button-prev) {
     font-family: Arial;
     font-weight: 400;
     font-size: 16px;
-    line-height: 1;
+    line-height: 1.2;
     letter-spacing: 0px;
     text-align: center;
     text-transform: uppercase;
@@ -1245,7 +1247,10 @@ body :is(.swiper-pagination-bullet-active) {
 }
 
 .footerLogoHldr {
+    max-width: 169px;
     width: 100%;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 .footerLogoHldr a {
@@ -1308,9 +1313,10 @@ body :is(.swiper-pagination-bullet-active) {
     font-family: Arial;
     font-weight: 400;
     font-size: 14px;
-    line-height: 1;
+    line-height: 1.2;
     letter-spacing: 0px;
-    color: #000;text-align: center;
+    color: #000;
+    text-align: center;
 }
 
 /* mainFooterSite */
